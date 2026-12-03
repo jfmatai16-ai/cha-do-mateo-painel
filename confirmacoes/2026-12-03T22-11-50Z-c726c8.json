@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-03T22-11-50Z-c726c8",
+  "nome": "João Felipe Matai",
+  "telefone": "(15) 98818-7660",
+  "telefoneDigits": "15988187660",
+  "acompanhantes": [
+    "Cecilia Matai",
+    "Cloe Matai"
+  ],
+  "totalPessoas": 3,
+  "confirmadoEm": "2026-12-03T22:11:50.516Z",
+  "checkedIn": false,
+  "origem": "convite-web"
+}
