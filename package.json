@@ -1,0 +1,10 @@
+{
+  "name": "cha-do-mateo-painel-privado",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Painel privado de confirmações de presença (RSVP) e integração com GitHub para o Chá de Bebê do Mateo.",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
