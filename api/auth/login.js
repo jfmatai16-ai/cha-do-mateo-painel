@@ -3,6 +3,7 @@ import {
   checkLoginRateLimit,
   clearFailedLogins,
   createSessionToken,
+  getConfiguredAdmins,
   isAuthConfigured,
   recordFailedLogin,
   verifyCredentials,
@@ -60,6 +61,12 @@ export default async function handler(req, res) {
 
   const result = verifyCredentials(body?.username, body?.password);
   if (!result.ok) {
+    console.warn("[auth/login] Falha na autenticacao", {
+      hasUser: Boolean(body?.username),
+      hasPass: Boolean(body?.password),
+      usernameMatched: Boolean(result.usernameMatched),
+      configuredCount: getConfiguredAdmins().length,
+    });
     recordFailedLogin(ip);
     await sleep(450);
     sendJson(res, 401, {
