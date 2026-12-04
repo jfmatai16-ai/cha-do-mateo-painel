@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04T00-13-25Z-7f40a5",
-  "nome": "João Felipe Matao",
+  "nome": "João Felipe Matai",
   "telefone": "(15) 98818-7660",
   "telefoneDigits": "15988187660",
   "acompanhantes": [
@@ -10,5 +10,6 @@
   "totalPessoas": 3,
   "confirmadoEm": "2026-12-04T00:13:25.911Z",
   "checkedIn": false,
-  "origem": "convite-web"
+  "origem": "convite-web",
+  "updatedAt": "2026-12-04T00:13:38.996Z"
 }
