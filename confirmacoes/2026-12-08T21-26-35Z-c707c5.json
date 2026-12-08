@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-08T21-26-35Z-c707c5",
+  "nome": "Samantha",
+  "telefone": "(11) 98044-9538",
+  "telefoneDigits": "11980449538",
+  "acompanhantes": [
+    "Leandro"
+  ],
+  "totalPessoas": 2,
+  "confirmadoEm": "2026-12-08T21:26:35.885Z",
+  "checkedIn": false,
+  "origem": "convite-web"
+}
